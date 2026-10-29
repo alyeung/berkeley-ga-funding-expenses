@@ -49,6 +49,7 @@ Mailing Address:
 Unique ID (UID): 
 Phone Number: 
 Email Address: 
+Reimbursement Description: [One sentence explanation of the event name, and approximate number of attendees]
 
 [Attach: Consolidated Receipt & Statement PDF]
 ```

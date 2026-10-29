@@ -2,7 +2,7 @@
 
 This guide outlines the procedures and responsibilities for EWMBAA Executive Board members, ASUC/GA Agents, and Financial Requestors when submitting and approving expense reports in CalLink Finance.
 
-Looking for the student-facing reimbursement checklist? See the **[4 Steps to Reimbursement Guidelines](./REIMBURSEMENT_GUIDELINES.md)**.
+Looking for the student-facing reimbursement checklist? See the **[3 Steps to Reimbursement Guidelines](./REIMBURSEMENT_GUIDELINES.md)**.
 
 ---
 
@@ -34,9 +34,10 @@ When a student submits their reimbursement table and consolidated PDF to `ewmbaa
 4. **Select Category & Account:**
    * Category: Select **Reimbursement**.
    * From Account: Choose the appropriate account (e.g., Graduate Assembly allocation or EWMBAA Miscellaneous/Club reserves). *Never select the SUMMARY account.*
-5. **Enter Payee Information:**
+5. **Enter Payee Information & Description:**
    * Enter the **student's** first name, last name, physical mailing address, phone, and email from their submission table.
    * Enter the student's **Unique ID (UID)** from the [Berkeley Directory](https://www.berkeley.edu/directory/) or their CalCentral profile.
+   * Enter the **Reimbursement Description** (event name and approximate attendee count) into the **Request Description** field to justify event legitimacy and GA food caps.
    * *Critical:* All payee fields must match the student's details so the payment or direct deposit issues to them, not to you.
 6. **Attach Documentation:**
    * Upload the student's **consolidated PDF** (containing both the itemized merchant receipt and credit card/bank statement screenshot).
