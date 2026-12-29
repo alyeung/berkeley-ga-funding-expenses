@@ -1,5 +1,5 @@
 {
-  "name": "berkeley-ga-funding-expenses",
+  "name": "berkeley-ga",
   "owner": {
     "name": "Allan Yeung",
     "url": "https://github.com/alyeung"
@@ -10,7 +10,7 @@
   },
   "plugins": [
     {
-      "name": "berkeley-ga-funding-expenses",
+      "name": "berkeley-ga",
       "description": "Draft GA-compliant funding proposals, separate GA vs. internal/MISC budget lines, and prepare 3-step CalLink reimbursement packets.",
       "version": "1.0.0",
       "source": "./",
