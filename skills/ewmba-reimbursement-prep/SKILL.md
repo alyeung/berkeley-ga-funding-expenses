@@ -7,16 +7,16 @@ description: Prepare and validate UC Berkeley student organization out-of-pocket
 
 Help EWMBAA students submit complete reimbursement packets and help officers review them against GA vs. EWMBAA MISC rules before filing or approving in CalLink.
 
-## Reference Files (in repo root)
-* `REIMBURSEMENT_GUIDELINES.md` — 3-step student checklist, ASUC DocuSign link, and email template to your club's finance approvers.
-* `OFFICER_FINANCE_GUIDE.md` — CalLink roster roles (Financial Requestor vs. ASUC/GA Agent), Stage 1 → Stage 2 review, splitting PRs across accounts, and GA vs. MISC rules.
+## Reference Files
+* `references/reimbursement-guidelines.md` — 3-step student checklist, ASUC DocuSign link, and email template to your club's finance approvers.
+* `references/officer-finance-guide.md` — CalLink roster roles (Financial Requestor vs. ASUC/GA Agent), Stage 1 → Stage 2 review, splitting PRs across accounts, and GA vs. MISC rules.
 
 *(To actually pre-fill a live CalLink Purchase Request in Chrome or check PDF size under 4 MB, hand off to the `callink-purchase-request` skill from `berkeley-callink-engage-finance` if installed.)*
 
 ## Workflow
 
 ### For Students / Payees (Preparing a Packet)
-1. Walk through the **3 steps** from `REIMBURSEMENT_GUIDELINES.md`:
+1. Walk through the **3 steps** from `references/reimbursement-guidelines.md`:
    * **Step 1:** Confirm ASUC Direct Deposit DocuSign form is on file once per year (separate from UCPath / CalCentral).
    * **Step 2:** Verify **1 single PDF** containing both:
      1. Itemized merchant receipt (vendor, date, items, total, **$0 remaining balance**).

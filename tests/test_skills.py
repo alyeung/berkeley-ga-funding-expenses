@@ -30,6 +30,8 @@ class PluginStructureTests(unittest.TestCase):
             "skills/ga-funding-proposal/references/funding-proposal-template.md",
             "skills/ga-funding-proposal/references/lessons-learned.md",
             "skills/ewmba-reimbursement-prep/SKILL.md",
+            "skills/ewmba-reimbursement-prep/references/reimbursement-guidelines.md",
+            "skills/ewmba-reimbursement-prep/references/officer-finance-guide.md",
             "REIMBURSEMENT_GUIDELINES.md",
             "OFFICER_FINANCE_GUIDE.md",
             "rules/AGENTS.md",
