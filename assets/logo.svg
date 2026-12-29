@@ -5,7 +5,7 @@
   <polygon points="64,34 99,51 64,68 29,51" fill="#003262" stroke="#003262" stroke-width="3" stroke-linejoin="round"/>
   <!-- Cap base -->
   <path d="M44,61 L44,76 C44,82 53,86 64,86 C75,86 84,82 84,76 L84,61 L64,71 Z" fill="#003262"/>
-  <!-- White tassel cord & drop -->
+  <!-- Tassel cord & drop -->
   <path d="M94,53 L94,74" stroke="#003262" stroke-width="4.5" stroke-linecap="round"/>
   <circle cx="94" cy="77" r="4.5" fill="#003262"/>
   <!-- Crisp grant / funding bar underneath -->
