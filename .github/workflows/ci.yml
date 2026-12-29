@@ -1,32 +1,51 @@
 name: Privacy & Plugin Checks
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
-  pull_request:
 
 permissions:
   contents: read
 
 jobs:
-  check:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Secret scan (gitleaks)
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          curl -sSL https://github.com/gitleaks/gitleaks/releases/download/v8.24.2/gitleaks_8.24.2_linux_x64.tar.gz \
+            | tar -xz -C /tmp gitleaks
+          if [ "$EVENT_NAME" = "pull_request" ]; then
+            /tmp/gitleaks detect --source . --log-opts="${BASE_SHA}..${HEAD_SHA}" --redact --no-banner
+          else
+            /tmp/gitleaks detect --source . --redact --no-banner
+          fi
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Install dependencies
+        run: pip install pyyaml bandit
+
       - name: Run privacy & hygiene check
         run: python3 scripts/check_privacy.py
 
-      - name: Validate plugin manifests (once present)
-        if: hashFiles('plugin.json') != ''
-        run: |
-          pip install pyyaml
-          python3 scripts/validate_manifests.py
+      - name: Validate plugin manifests and SKILL.md frontmatter
+        run: python3 scripts/validate_manifests.py
 
-      - name: Run smoke tests
-        if: hashFiles('tests/test_skills.py') != ''
+      - name: Python security scan (bandit)
+        run: bandit -q -r scripts tests -ll
+
+      - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
