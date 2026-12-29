@@ -109,7 +109,7 @@ def scan(staged_only: bool = False) -> int:
             issues.append(f"{rel}: [Blocked file type] ({path.suffix.lower()})")
             continue
 
-        if path.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".svg", ".ico"}:
+        if path.suffix.lower() in {".png", ".jpg", ".jpeg", ".webp", ".ico"}:
             continue
 
         try:
