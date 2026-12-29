@@ -26,7 +26,7 @@ Only authorized officers on your organization's CalLink roster can manage financ
 
 ## 2. Submitting a Purchase Request (PR) for a Student
 
-When a student submits their reimbursement table and consolidated PDF to `ewmbaa-haas@`, a Financial Requestor or Agent submits the PR on CalLink:
+When a student submits their reimbursement details and consolidated PDF to the club officers who approve proposals and Purchase Requests, a Financial Requestor or Agent submits the PR on CalLink:
 
 1. **Log into CalLink:** Go to [callink.berkeley.edu](https://callink.berkeley.edu/).
 2. **Navigate to Finance:** Click your profile icon $\rightarrow$ **Manage** $\rightarrow$ Select your organization $\rightarrow$ **Finance**.

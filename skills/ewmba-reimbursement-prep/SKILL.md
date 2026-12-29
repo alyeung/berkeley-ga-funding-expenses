@@ -1,6 +1,6 @@
 ---
 name: ewmba-reimbursement-prep
-description: Prepare and validate UC Berkeley Haas EWMBAA out-of-pocket reimbursement packets for students and officers. Covers the 3-step student checklist (ASUC DocuSign direct deposit, consolidated receipt + payment proof PDF, email template to ewmbaa-haas@), officer Stage 1→2 review in CalLink, and separating GA-funded rules from EWMBAA MISC-funded expenses (where alcohol, merch, and gifts are allowed).
+description: Prepare and validate UC Berkeley student organization out-of-pocket reimbursement packets (GA and internal club/MISC funds). Covers the 3-step student checklist (ASUC DocuSign direct deposit, consolidated receipt + payment proof PDF, email template to club finance approvers), officer Stage 1→2 review in CalLink, and separating GA-funded rules from internal/MISC-funded expenses (where alcohol, merch, and gifts are allowed).
 ---
 
 # EWMBAA Reimbursement Prep
@@ -8,7 +8,7 @@ description: Prepare and validate UC Berkeley Haas EWMBAA out-of-pocket reimburs
 Help EWMBAA students submit complete reimbursement packets and help officers review them against GA vs. EWMBAA MISC rules before filing or approving in CalLink.
 
 ## Reference Files (in repo root)
-* `REIMBURSEMENT_GUIDELINES.md` — 3-step student checklist, ASUC DocuSign link, and email template to `ewmbaa-haas@`.
+* `REIMBURSEMENT_GUIDELINES.md` — 3-step student checklist, ASUC DocuSign link, and email template to your club's finance approvers.
 * `OFFICER_FINANCE_GUIDE.md` — CalLink roster roles (Financial Requestor vs. ASUC/GA Agent), Stage 1 → Stage 2 review, splitting PRs across accounts, and GA vs. MISC rules.
 
 *(To actually pre-fill a live CalLink Purchase Request in Chrome or check PDF size under 4 MB, hand off to the `callink-purchase-request` skill from `berkeley-callink-engage-finance` if installed.)*
@@ -22,7 +22,7 @@ Help EWMBAA students submit complete reimbursement packets and help officers rev
      1. Itemized merchant receipt (vendor, date, items, total, **$0 remaining balance**).
      2. Proof of payment (card/bank statement showing name, last 4 digits, date, amount, vendor).
      * Flag disallowed payment methods: cash, Venmo, Zelle, and PayPal cannot be reimbursed.
-   * **Step 3:** Generate the pre-filled email template to `ewmbaa-haas@` (Cc current VP of Finance & Finance officers) with all required fields: First/Last Name, Mailing Address, UID, Phone, Email, and one-sentence Reimbursement Description (event name + approximate attendee count).
+   * **Step 3:** Generate the pre-filled email template to **the club's finance approvers** (officers who approve proposals and Purchase Requests / ASUC–GA Agents) with all required fields: First/Last Name, Mailing Address, UID, Phone, Email, and one-sentence Reimbursement Description (event name + approximate attendee count).
 
 ### For Officers / Board Members (Reviewing a Packet)
 1. **Confirm the funding source first:**

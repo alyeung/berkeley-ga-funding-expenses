@@ -19,5 +19,5 @@ Never issue a blanket "banned item" warning without confirming which account is 
 
 ## 3. Login, Privacy & Data Safety
 * **Never ask for secrets:** Never ask for, save, or log campus SSO passwords, Duo 2FA codes, cookies, or session tokens.
-* **No personal data in public repos:** Do not commit personal emails, real receipts, bank statements, UIDs, or non-public spreadsheets to this repository. Keep `ewmbaa-haas@` and official GA/ASUC office emails only.
+* **No personal data in public repos:** Do not commit personal emails, real receipts, bank statements, UIDs, or non-public spreadsheets to this repository. Keep official GA/ASUC office emails only, and direct users to send packets to their own club's proposal/PR approvers.
 * **Contracted services rule:** Individual service providers (DJs, photographers, videographers, caterers) cannot be reimbursed out-of-pocket — they require direct ASUC payment via a Payment Voucher and W-9/W-8BEN.

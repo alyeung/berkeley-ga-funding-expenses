@@ -31,7 +31,7 @@ npx skills add alyeung/ewmba-funding-toolset
 | [`skills/ga-funding-proposal`](./skills/ga-funding-proposal/SKILL.md) | Drafts and reviews GA proposals, matches deadlines, checks $20/$1 food caps and plant-based bonuses, and splits GA-eligible vs. MISC-only lines. |
 | [`skills/ewmba-reimbursement-prep`](./skills/ewmba-reimbursement-prep/SKILL.md) | Walks students through the 3-step checklist and checks officer PR packets against GA vs. MISC rules. |
 | [`rules/AGENTS.md`](./rules/AGENTS.md) | Always-on guardrails: check funding source first (GA vs. MISC), verify caps in the guide, protect login/privacy. |
-| [`REIMBURSEMENT_GUIDELINES.md`](./REIMBURSEMENT_GUIDELINES.md) | Student-facing 3-step reimbursement checklist and email template to `ewmbaa-haas@`. |
+| [`REIMBURSEMENT_GUIDELINES.md`](./REIMBURSEMENT_GUIDELINES.md) | Student-facing 3-step reimbursement checklist and email template to your club's finance approvers. |
 | [`OFFICER_FINANCE_GUIDE.md`](./OFFICER_FINANCE_GUIDE.md) | Officer guide for CalLink roster roles, Stage 1 → Stage 2 approvals, and GA vs. MISC rules. |
 
 ---

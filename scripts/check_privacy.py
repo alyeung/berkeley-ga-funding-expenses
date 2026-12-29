@@ -7,7 +7,7 @@ accidental commits of:
   - Blocked binary/data files (.xlsx, .xls, .pdf, .docx, .csv, .m4a, etc.)
   - Hardcoded local filesystem paths (file:///Users/..., /Users/<name>/...)
   - Personal/individual email addresses or short Haas handles
-    (allows EWMBAA role alias `ewmbaa-haas@` and `example.com`)
+    (allows official GA/ASUC office emails and `example.com`)
   - Real UC chartstrings (4-XX-XXXXXX)
   - Real CalLink request IDs (18xxxxx / 19xxxxx)
 
@@ -38,7 +38,7 @@ BLOCKED_EXTENSIONS = {
     ".zip",
 }
 
-ALLOWED_EMAIL_LOCAL_PREFIXES = ("ewmbaa-haas@",)
+ALLOWED_EMAIL_LOCAL_PREFIXES: tuple[str, ...] = ()
 
 # Public UC Berkeley / Graduate Assembly office addresses cited in the official Funding Guide
 ALLOWED_PUBLIC_EMAILS = {

@@ -37,8 +37,8 @@ Place two items into a document and export/print as a **single PDF**:
 
 Copy the template below, paste it into an email, attach your **PDF**, and send:
 
-* **To:** `ewmbaa-haas@`
-* **Cc:** Current VP of Finance & EWMBAA Finance Officers *(ask in Slack or check the officer roster for current handles)*
+* **To:** Your club's finance email or treasurer/VP of Finance (whoever submits and approves proposals and Purchase Requests)
+* **Cc:** Any other officers on your club's CalLink roster who approve Purchase Requests / ASUC–GA Agents
 
 ```text
 Subject: Reimbursement Request - [Event Name] - [Your Name]
