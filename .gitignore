@@ -18,6 +18,7 @@
 !/tests/
 !/.githooks/
 !/.github/
+!/.gemini/
 
 
 # Still ignore OS, Python, and binary document files

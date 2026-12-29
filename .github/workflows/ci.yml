@@ -1,32 +1,42 @@
 name: Privacy & Plugin Checks
 
 on:
+  pull_request:
+    branches: [main]
   push:
     branches: [main]
-  pull_request:
 
 permissions:
   contents: read
 
 jobs:
-  check:
+  verify:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Secret scan (gitleaks)
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
+      - name: Install dependencies
+        run: pip install pyyaml bandit
+
       - name: Run privacy & hygiene check
         run: python3 scripts/check_privacy.py
 
-      - name: Validate plugin manifests (once present)
-        if: hashFiles('plugin.json') != ''
-        run: |
-          pip install pyyaml
-          python3 scripts/validate_manifests.py
+      - name: Validate plugin manifests and SKILL.md frontmatter
+        run: python3 scripts/validate_manifests.py
 
-      - name: Run smoke tests
-        if: hashFiles('tests/test_skills.py') != ''
+      - name: Python security scan (bandit)
+        run: bandit -q -r scripts tests -ll
+
+      - name: Run unit tests
         run: python3 -m unittest discover -s tests -v
