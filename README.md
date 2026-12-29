@@ -1,7 +1,7 @@
-# EWMBAA Funding & Reimbursement Toolset
-### Evening & Weekend MBA Association (EWMBAA) · UC Berkeley Haas
+# Berkeley GA Funding & Expense Reporting
+### Graduate Assembly (GA) Grant Proposals & Student Reimbursements · UC Berkeley
 
-A plugin & skill bundle for **UC Berkeley Haas EWMBAA** student leaders to draft Graduate Assembly (GA) funding proposals, keep **GA vs. EWMBAA MISC** spending properly separated, and prepare out-of-pocket reimbursements.
+A plugin & skill bundle for **any UC Berkeley graduate student organization (GRSO)** drafting Graduate Assembly (GA) grant requests, separating **GA vs. internal/MISC** spending, and preparing out-of-pocket expense reimbursements. Originally built for the Haas Evening & Weekend MBA Association (EWMBAA).
 
 Pairs cleanly with [`berkeley-callink-engage-finance`](https://github.com/alyeung/berkeley-callink-engage-finance) (which handles CalLink balance audits, Purchase Request pre-fill, and Excel budget reconciliation).
 
@@ -15,12 +15,12 @@ Works with **Claude Code**, **Antigravity**, **Gemini CLI**, **Codex**, or **Cur
 
 ```bash
 # Universal (Cursor, Codex, Claude Code, Antigravity, Gemini CLI)
-npx skills add alyeung/ewmba-funding-toolset
+npx skills add alyeung/berkeley-ga-funding-expenses
 ```
 
-* **Claude Code:** `/plugin marketplace add alyeung/ewmba-funding-toolset`
-* **Antigravity:** `agy plugin install https://github.com/alyeung/ewmba-funding-toolset`
-* **Gemini CLI:** `gemini extensions install https://github.com/alyeung/ewmba-funding-toolset`
+* **Claude Code:** `/plugin marketplace add alyeung/berkeley-ga-funding-expenses`
+* **Antigravity:** `agy plugin install https://github.com/alyeung/berkeley-ga-funding-expenses`
+* **Gemini CLI:** `gemini extensions install https://github.com/alyeung/berkeley-ga-funding-expenses`
 
 ---
 

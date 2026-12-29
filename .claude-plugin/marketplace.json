@@ -1,17 +1,17 @@
 {
-  "name": "ewmba-funding-toolset",
+  "name": "berkeley-ga-funding-expenses",
   "owner": {
     "name": "Allan Yeung",
     "url": "https://github.com/alyeung"
   },
   "metadata": {
-    "description": "UC Berkeley Haas EWMBAA skills for Graduate Assembly (GA) funding proposals, GA vs. MISC compliance, and student reimbursement prep.",
+    "description": "UC Berkeley skills for Graduate Assembly (GA) grant proposals, GA vs. internal/MISC compliance, and student expense reimbursement prep.",
     "version": "1.0.0"
   },
   "plugins": [
     {
-      "name": "ewmba-funding-toolset",
-      "description": "Draft GA-compliant funding proposals, separate GA vs. EWMBAA MISC budget lines, and prepare 3-step EWMBAA reimbursement packets.",
+      "name": "berkeley-ga-funding-expenses",
+      "description": "Draft GA-compliant funding proposals, separate GA vs. internal/MISC budget lines, and prepare 3-step CalLink reimbursement packets.",
       "version": "1.0.0",
       "source": "./",
       "license": "MIT",

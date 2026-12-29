@@ -1,21 +1,21 @@
 {
-  "name": "ewmba-funding-toolset",
-  "displayName": "EWMBAA Funding & Reimbursements",
+  "name": "berkeley-ga-funding-expenses",
+  "displayName": "Berkeley GA Funding & Expense Reporting",
   "version": "1.0.0",
-  "description": "UC Berkeley Haas EWMBAA plugin for Graduate Assembly (GA) funding proposals, round deadline checks, GA vs. MISC compliance, and 3-step student reimbursement prep.",
+  "description": "UC Berkeley plugin for Graduate Assembly (GA) grant proposals, round deadline checks, GA vs. internal/MISC fund compliance, and 3-step student expense reimbursement prep.",
   "logo": "assets/logo.svg",
   "author": {
     "name": "Allan Yeung",
     "url": "https://github.com/alyeung"
   },
-  "homepage": "https://github.com/alyeung/ewmba-funding-toolset",
+  "homepage": "https://github.com/alyeung/berkeley-ga-funding-expenses",
   "repository": {
     "type": "git",
-    "url": "https://github.com/alyeung/ewmba-funding-toolset"
+    "url": "https://github.com/alyeung/berkeley-ga-funding-expenses"
   },
   "suggestedPrompts": [
-    "Draft a GA funding proposal for our upcoming mixer and check which round deadline applies.",
-    "Split this event budget between GA-eligible lines and EWMBAA MISC funds (alcohol, merch, gifts).",
+    "Draft a GA funding proposal for our upcoming event and check which round deadline applies.",
+    "Split this event budget between GA-eligible lines and internal/MISC funds (alcohol, merch, gifts, off-campus venue).",
     "Check my reimbursement packet against the 3-step checklist and draft the email to my club's finance approvers."
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "name": "ewmba-funding-toolset",
+  "name": "berkeley-ga-funding-expenses",
   "version": "1.0.0",
-  "description": "UC Berkeley Haas EWMBAA toolkit for Graduate Assembly (GA) funding proposals and student reimbursement prep.",
+  "description": "UC Berkeley toolkit for Graduate Assembly (GA) grant proposals and student expense reimbursement prep.",
   "contextFileName": "rules/AGENTS.md"
 }
