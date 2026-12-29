@@ -8,6 +8,12 @@ Works with [`berkeley-callink-engage-finance`](https://github.com/alyeung/berkel
 
 **Need your money back?** Start with the **[3-Step Reimbursement Guide](./REIMBURSEMENT_GUIDELINES.md)**.
 
+## Try It Now
+
+* *"Draft a GA grant request for my club's mixer."*
+* *"Can we pay for alcohol and an off-campus venue?"*
+* *"Check my receipt PDF and write the email to my treasurer."*
+
 ---
 
 ## Install
@@ -53,6 +59,9 @@ Receipts are due on CalLink **30 days** after each event. Fall GA money ends **D
 
 See the full list in [`funding-schedule.md`](./skills/ga-funding-proposal/references/funding-schedule.md).
 
+<details>
+<summary>Show all 2026–2027 GA round deadlines</summary>
+
 | Round | Due Date | Decision | Max Grant |
 | :--- | :--- | :--- | :--- |
 | **Summer** | June 16, 2026 | June 25, 2026 | **$1,500** (**$2,000** plant-based) + **$500** Continuing |
@@ -66,6 +75,8 @@ See the full list in [`funding-schedule.md`](./skills/ga-funding-proposal/refere
 | **April** | March 16, 2027 | April 1, 2027 | **$500** Continuing |
 | **May** | April 20, 2027 | May 6, 2027 | **$500** Continuing |
 | **June** | May 18, 2027 | June 3, 2027 | **$500** Continuing |
+
+</details>
 
 ---
 
