@@ -1,4 +1,4 @@
-# Code Review Style Guide — berkeley-ga-funding-expenses
+# Code Review Style Guide — berkeley-ga
 
 This is a **public, reusable** plugin and skill repository for UC Berkeley Graduate Assembly (GA) grant requests and student organization expense reimbursements.
 

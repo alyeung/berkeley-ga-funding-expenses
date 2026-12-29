@@ -1,10 +1,10 @@
-# Berkeley GA Funding & Expense Reporting
+# Berkeley GA Funding
 
 Write UC Berkeley Graduate Assembly (GA) grant requests. Prepare student reimbursements. Keep GA money and club money apart.
 
 Built for any UC Berkeley graduate student club (GRSO). Started by the Haas Evening & Weekend MBA Association (EWMBAA).
 
-Works with [`berkeley-callink-engage-finance`](https://github.com/alyeung/berkeley-callink-engage-finance) for CalLink balance checks, form fills, and Excel budgets.
+Works with [`berkeley-callink`](https://github.com/alyeung/berkeley-callink-engage-finance) for CalLink balance checks, form fills, and Excel budgets.
 
 **Need your money back?** Start with the **[3-Step Reimbursement Guide](./REIMBURSEMENT_GUIDELINES.md)**.
 
@@ -28,6 +28,8 @@ npx skills add alyeung/berkeley-ga-funding-expenses
 * **Claude Code:** `/plugin marketplace add alyeung/berkeley-ga-funding-expenses`
 * **Antigravity:** `agy plugin install https://github.com/alyeung/berkeley-ga-funding-expenses`
 * **Gemini CLI:** `gemini extensions install https://github.com/alyeung/berkeley-ga-funding-expenses`
+
+> **Already installed as `berkeley-ga-funding-expenses`?** Remove the old plugin and reinstall so it picks up the new `berkeley-ga` name.
 
 ---
 

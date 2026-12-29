@@ -1,6 +1,6 @@
 {
-  "name": "berkeley-ga-funding-expenses",
-  "displayName": "Berkeley GA Funding & Expense Reporting",
+  "name": "berkeley-ga",
+  "displayName": "Berkeley GA Funding",
   "version": "1.0.0",
   "description": "UC Berkeley plugin for Graduate Assembly (GA) grant proposals, round deadline checks, GA vs. internal/MISC fund compliance, and 3-step student expense reimbursement prep.",
   "logo": "assets/logo.svg",

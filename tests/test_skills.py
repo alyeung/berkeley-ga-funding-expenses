@@ -1,4 +1,4 @@
-"""Smoke tests for berkeley-ga-funding-expenses plugin structure and references."""
+"""Smoke tests for berkeley-ga plugin structure and references."""
 
 import json
 import unittest
@@ -15,7 +15,10 @@ class PluginStructureTests(unittest.TestCase):
         )
         gem = json.loads((ROOT / "gemini-extension.json").read_text(encoding="utf-8"))
 
-        self.assertEqual(plugin["name"], "berkeley-ga-funding-expenses")
+        self.assertEqual(plugin["name"], "berkeley-ga")
+        self.assertEqual(mp["name"], plugin["name"])
+        self.assertEqual(mp["plugins"][0]["name"], plugin["name"])
+        self.assertEqual(gem["name"], plugin["name"])
         self.assertEqual(plugin["version"], mp["metadata"]["version"])
         self.assertEqual(plugin["version"], mp["plugins"][0]["version"])
         self.assertEqual(plugin["version"], gem["version"])

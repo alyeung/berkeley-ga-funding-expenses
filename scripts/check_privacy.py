@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Privacy & hygiene guardrail for berkeley-ga-funding-expenses.
+Privacy & hygiene guardrail for berkeley-ga.
 
 Checks git-tracked files (or staged files with --staged) to prevent
 accidental commits of:

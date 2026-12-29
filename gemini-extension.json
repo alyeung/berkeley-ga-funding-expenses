@@ -1,5 +1,5 @@
 {
-  "name": "berkeley-ga-funding-expenses",
+  "name": "berkeley-ga",
   "version": "1.0.0",
   "description": "UC Berkeley toolkit for Graduate Assembly (GA) grant proposals and student expense reimbursement prep.",
   "contextFileName": "rules/AGENTS.md"
