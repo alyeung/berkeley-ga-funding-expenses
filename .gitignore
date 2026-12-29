@@ -3,6 +3,8 @@
 
 # Except these files/folders
 !/README.md
+!/CONTRIBUTING.md
+!/SECURITY.md
 !/examples/
 !/.gitignore
 !/LICENSE
