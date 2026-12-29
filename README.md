@@ -1,24 +1,63 @@
-# EWMBA Funding Proposal Guide: CLI vs. Browser
-### Evening & Weekend MBA Association (EWMBAA) UC Berkeley
+# EWMBAA Funding & Reimbursement Toolset
+### Evening & Weekend MBA Association (EWMBAA) · UC Berkeley Haas
 
-Welcome, EWMBA Student Leaders! This workspace is designed to help you draft high-impact, GA-compliant funding proposals using AI. Below is the current funding schedule, followed by options for using these tools.
+A plugin & skill bundle for **UC Berkeley Haas EWMBAA** student leaders to draft Graduate Assembly (GA) funding proposals, keep **GA vs. EWMBAA MISC** spending properly separated, and prepare out-of-pocket reimbursements.
+
+Pairs cleanly with [`berkeley-callink-engage-finance`](https://github.com/alyeung/berkeley-callink-engage-finance) (which handles CalLink balance audits, Purchase Request pre-fill, and Excel budget reconciliation).
 
 **Looking for reimbursements?** Follow the **[3 Steps to Reimbursement Guidelines](./REIMBURSEMENT_GUIDELINES.md)**.
 
 ---
 
+## Install as a Plugin / Skill
+
+Works with **Claude Code**, **Antigravity**, **Gemini CLI**, **Codex**, or **Cursor**:
+
+```bash
+# Universal (Cursor, Codex, Claude Code, Antigravity, Gemini CLI)
+npx skills add alyeung/ewmba-funding-toolset
+```
+
+* **Claude Code:** `/plugin marketplace add alyeung/ewmba-funding-toolset`
+* **Antigravity:** `agy plugin install https://github.com/alyeung/ewmba-funding-toolset`
+* **Gemini CLI:** `gemini extensions install https://github.com/alyeung/ewmba-funding-toolset`
+
+---
+
+## What's Inside
+
+| Component | What it does |
+| :--- | :--- |
+| [`skills/ga-funding-proposal`](./skills/ga-funding-proposal/SKILL.md) | Drafts and reviews GA proposals, matches deadlines, checks $20/$1 food caps and plant-based bonuses, and splits GA-eligible vs. MISC-only lines. |
+| [`skills/ewmba-reimbursement-prep`](./skills/ewmba-reimbursement-prep/SKILL.md) | Walks students through the 3-step checklist and checks officer PR packets against GA vs. MISC rules. |
+| [`rules/AGENTS.md`](./rules/AGENTS.md) | Always-on guardrails: check funding source first (GA vs. MISC), verify caps in the guide, protect login/privacy. |
+| [`REIMBURSEMENT_GUIDELINES.md`](./REIMBURSEMENT_GUIDELINES.md) | Student-facing 3-step reimbursement checklist and email template to `ewmbaa-haas@`. |
+| [`OFFICER_FINANCE_GUIDE.md`](./OFFICER_FINANCE_GUIDE.md) | Officer guide for CalLink roster roles, Stage 1 → Stage 2 approvals, and GA vs. MISC rules. |
+
+---
+
+## GA vs. EWMBAA MISC Funds (Important!)
+
+Always check which account is paying before flagging an item:
+
+* **GA Funds (Graduate Assembly):** Strict rules apply — *no* alcohol, branded merch, thank-you gifts, bottled water, non-compostable cutlery, or alumni/selective-only events. Receipts due within **30 days**; hard cutoffs are **Dec 31** (Fall) and **Jun 30** (Spring).
+* **EWMBAA MISC Funds (Program Office / Internal Club Reserves):** **Alcohol, branded merch, thank-you gifts, and alumni/selective mixers ARE allowed** when funded from MISC reserves, subject to EWMBAA Executive Board / VP of Finance pre-approval.
+* **Mixed events:** Keep GA-eligible and MISC-only items on separate budget lines and separate CalLink Purchase Requests.
+
+---
+
 ## GA Funding Proposal Schedule (2026-2027)
 
-Below is the official GA Funding deadlines schedule extracted from the [GA Funding - CalLink at UC Berkeley.pdf](file:///Users/allanyeung/Documents/ewmba-fund/templates/GA%20Funding%20-%20CalLink%20at%20UC%20Berkeley.pdf). Note that all receipts are due 30 days after the event date.
+See full table in [`skills/ga-funding-proposal/references/funding-schedule.md`](./skills/ga-funding-proposal/references/funding-schedule.md). Receipts are due on CalLink within **30 days** of the event date.
 
 | Round | Proposal Deadline | Decisions Announced | Max Funding & Limits | Notes |
 | :--- | :--- | :--- | :--- | :--- |
-| **Summer** | June 16, 2026 | June 25, 2026 | **$1,500** Large Project (**$2,000** if Plant-Based) + **$500** Continuing | Large-Project Funding available specifically for events between June 30 and September 12. Approved by the Executive. |
+| **Summer** | June 16, 2026 | June 25, 2026 | **$1,500** Large Project (**$2,000** if Plant-Based) + **$500** Continuing | Events June 30 – Sept 12. |
 | **September** | August 31, 2026 | September 10, 2026 | **$1,500** Large Project (**$2,000** if Plant-Based) + **$500** Continuing | Large-Project Funding available. |
 | **October** | September 15, 2026 | October 1, 2026 | **$500** Continuing | |
 | **November** | October 20, 2026 | November 5, 2026 | **$500** Continuing | |
 | **December** | November 17, 2026 | December 3, 2026 | **$500** Continuing | |
-| **January** | November 17, 2026 | December 3, 2026 | **$1,500** Large Project (**$2,000** if Plant-Based) + **$500** Continuing | Large-Project Funding available. Early deadline. New GRSOs starting in Spring are encouraged to apply. |
+| **January** | November 17, 2026 | December 3, 2026 | **$1,500** Large Project (**$2,000** if Plant-Based) + **$500** Continuing | Early deadline for Spring Large Projects. |
 | **February** | January 19, 2027 | February 4, 2027 | **$500** Continuing | |
 | **March** | February 16, 2027 | March 4, 2027 | **$500** Continuing | |
 | **April** | March 16, 2027 | April 1, 2027 | **$500** Continuing | |
@@ -27,71 +66,25 @@ Below is the official GA Funding deadlines schedule extracted from the [GA Fundi
 
 ---
 
-## CLI vs. Browser: Selection Guide
+## References & Examples
 
-| Feature | **Gemini CLI** (Power User) | **ChatGPT/Browser** (Quick Start) |
-| :--- | :--- | :--- |
-| **Effort** | 5-minute setup (once). | No setup required. |
-| **Capability** | **Autonomous.** Reads guide, researches URLs, and writes files directly to your folder. | **Manual.** You must upload files and copy-paste results. |
-| **Accuracy** | High. Cross-references the 590-line policy guide line-by-line. | Medium. May hallucinate rules if the chat context becomes too long. |
-| **Best For** | VPs of Finance or anyone managing multiple proposals. | One-off, simple proposals. |
+* **[2026-27 GA Funding Guide](./skills/ga-funding-proposal/references/2026-27-funding-guide.md)** — Official policy manual.
+* **[Funding Proposal Template](./skills/ga-funding-proposal/references/funding-proposal-template.md)** — Master template optimized for GA compliance.
+* **[Summer 2026 Lessons Learned](./skills/ga-funding-proposal/references/lessons-learned.md)** — Takeaways from real GA round decisions.
+* **[examples/](./examples/)** — Real proposal examples (`WE_LAUNCH_FUNDING_PROPOSAL.md`, `RELAUNCH_FUNDING_PROPOSAL.md`, `DECEMBER_GALA_FUNDING_PROPOSAL.md`, `LESSONS_LEARNED.md`).
 
 ---
 
-## Path A: Gemini CLI (Automated)
+## Repo Safety Checks
 
-Use this path if you want the AI to autonomously research your event and generate the draft files for you.
+A pre-commit hook (`.githooks/pre-commit`) and GitHub Actions CI (`.github/workflows/ci.yml`) automatically guard against accidental uploads of receipts, spreadsheets, PDFs, Word docs, hardcoded local paths, or personal email addresses.
 
-### 1. Installation
-To set up the CLI, follow the installation instructions here:
-**[EWMBA Gemini Installer](https://github.com/alyeung/mba-gemini-install)**
-
-### 2. Workflow
-Open your terminal in this project folder and run:
-`gemini "Draft a $2,000 proposal for [Event Name] using the templates in /templates and researching [URL]."`
-
----
-
-## Path B: Browser / Web Interface (Manual)
-
-Use this path to generate a quick draft directly in your web browser.
-
-### 1. Start a New Chat
-Go to [ChatGPT](https://chatgpt.com) or [Gemini](https://gemini.google.com).
-
-### 2. Upload Context Files
-You must upload the following files from the `/templates` folder to provide the AI with the required context:
-1. [2026-27 Funding Guide.md](file:///Users/allanyeung/Documents/ewmba-fund/templates/2026-27%20Funding%20Guide.md) (Policy Rules)
-2. [FUNDING_PROPOSAL_TEMPLATE.md](file:///Users/allanyeung/Documents/ewmba-fund/templates/FUNDING_PROPOSAL_TEMPLATE.md) (Template Format)
-
-### 3. Prompt
-Use the following prompt format:
-> "I have uploaded the GA Funding Guide and a Template. Help me draft a $2,000 proposal for [Event Name] on [Date]. 
-> 
-> 1. Use the **Template** format exactly.
-> 2. Cross-reference the **Funding Guide** to ensure we don't violate location or class-year rules.
-> 3. Here are the event details: [Paste Link or Description].
-> 4. Focus the budget on [Catering/Supplies]."
-
----
-
-## Project Structure
-*   **[REIMBURSEMENT_GUIDELINES.md](./REIMBURSEMENT_GUIDELINES.md)**: 3-step out-of-pocket reimbursement checklist for students/payees.
-*   **[OFFICER_FINANCE_GUIDE.md](./OFFICER_FINANCE_GUIDE.md)**: CalLink submission workflow, Stage 2 approval process, and GA/EWMBAA compliance rules for board members.
-*   **[templates/FUNDING_PROPOSAL_TEMPLATE.md](file:///Users/allanyeung/Documents/ewmba-fund/templates/FUNDING_PROPOSAL_TEMPLATE.md)**: Master template optimized for GA compliance.
-*   **[templates/2026-27 Funding Guide.md](file:///Users/allanyeung/Documents/ewmba-fund/templates/2026-27%20Funding%20Guide.md)**: The official policy manual.
-*   **[templates/GA Funding - CalLink at UC Berkeley.pdf](file:///Users/allanyeung/Documents/ewmba-fund/templates/GA%20Funding%20-%20CalLink%20at%20UC%20Berkeley.pdf)**: Schedule and deadlines.
-*   **[examples/](file:///Users/allanyeung/Documents/ewmba-fund/examples)**: Real proposal examples and analyses.
-    *   **[examples/WE_LAUNCH_FUNDING_PROPOSAL.md](file:///Users/allanyeung/Documents/ewmba-fund/examples/WE_LAUNCH_FUNDING_PROPOSAL.md)**: The WeLaunch funding proposal. This proposal was **approved** by the GA (final allocation: $1,500). A Word document format is available at [examples/WE_LAUNCH_FUNDING_PROPOSAL.docx](file:///Users/allanyeung/Documents/ewmba-fund/examples/WE_LAUNCH_FUNDING_PROPOSAL.docx).
-    *   **[examples/RELAUNCH_FUNDING_PROPOSAL.md](file:///Users/allanyeung/Documents/ewmba-fund/examples/RELAUNCH_FUNDING_PROPOSAL.md)**: The ReLaunch supplementary funding proposal. This proposal was **abandoned/not submitted** because catering was already available through other sources.
-    *   **[examples/LESSONS_LEARNED.md](file:///Users/allanyeung/Documents/ewmba-fund/examples/LESSONS_LEARNED.md)**: A summary of key lessons learned from Summer round approvals and decisions across Registered Student Organizations (RSOs).
-
----
-
-## Strategic Guidelines
-*   **Plant-Based Funding Bonus:** Certifying as 100% plant-based unlocks a secondary sustainability fund, increasing the likelihood of receiving the full $2,000 award.
-*   **Student-Led Rationale:** Emphasize that the event is student-organized and student-led. The GA prioritizes peer-to-peer initiatives over school-sponsored programs.
-*   **Avoid Exclusivity:** Do not use restrictive language such as "Mandatory" or "Class of 202X." Frame events as "Community Mixers" to satisfy the GA's Open Access requirements.
+```bash
+# Run manually anytime
+python3 scripts/check_privacy.py
+python3 scripts/validate_manifests.py
+python3 -m unittest discover -s tests
+```
 
 ---
 *Created by Allan Yeung, VP of Finance*

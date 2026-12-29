@@ -38,7 +38,7 @@ Place two items into a document and export/print as a **single PDF**:
 Copy the template below, paste it into an email, attach your **PDF**, and send:
 
 * **To:** `ewmbaa-haas@`
-* **Cc:** Allan (`allan_yeung@`), Jason (`jalau@`), Nick (`nick_perez@`)
+* **Cc:** Current VP of Finance & EWMBAA Finance Officers *(ask in Slack or check the officer roster for current handles)*
 
 ```text
 Subject: Reimbursement Request - [Event Name] - [Your Name]

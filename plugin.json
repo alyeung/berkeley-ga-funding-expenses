@@ -1,0 +1,21 @@
+{
+  "name": "ewmba-funding-toolset",
+  "displayName": "EWMBAA Funding & Reimbursements",
+  "version": "1.0.0",
+  "description": "UC Berkeley Haas EWMBAA plugin for Graduate Assembly (GA) funding proposals, round deadline checks, GA vs. MISC compliance, and 3-step student reimbursement prep.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Allan Yeung",
+    "url": "https://github.com/alyeung"
+  },
+  "homepage": "https://github.com/alyeung/ewmba-funding-toolset",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alyeung/ewmba-funding-toolset"
+  },
+  "suggestedPrompts": [
+    "Draft a GA funding proposal for our upcoming mixer and check which round deadline applies.",
+    "Split this event budget between GA-eligible lines and EWMBAA MISC funds (alcohol, merch, gifts).",
+    "Check my reimbursement packet against the 3-step EWMBAA checklist and draft the email to ewmbaa-haas@."
+  ]
+}

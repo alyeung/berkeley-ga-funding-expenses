@@ -3,13 +3,29 @@
 
 # Except these files/folders
 !/README.md
-!/templates/
 !/examples/
 !/.gitignore
 !/LICENSE
 !/REIMBURSEMENT_GUIDELINES.md
 !/OFFICER_FINANCE_GUIDE.md
+!/plugin.json
+!/gemini-extension.json
+!/.claude-plugin/
+!/assets/
+!/rules/
+!/skills/
+!/scripts/
+!/tests/
+!/.githooks/
+!/.github/
 
 
-# Still ignore OS junk
+# Still ignore OS, Python, and binary document files
 .DS_Store
+__pycache__/
+*.pyc
+*.pdf
+*.docx
+*.xlsx
+*.xls
+*.csv

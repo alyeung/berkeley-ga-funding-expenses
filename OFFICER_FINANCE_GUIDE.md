@@ -101,14 +101,15 @@ When reimbursing expenses funded by the Graduate Assembly:
 * **Contracted Services:**
   * Services performed by individuals (e.g., photographers, DJs, videographers, caterers) cannot be reimbursed out-of-pocket.
   * They must be paid directly by ASUC using a signed **Payment Voucher** and completed tax forms (W-9 or W-8BEN).
-* *Full Policy Reference:* See the complete [2026-27 GA Funding Guide](./templates/2026-27%20Funding%20Guide.md).
+* *Full Policy Reference:* See the complete [2026-27 GA Funding Guide](./skills/ga-funding-proposal/references/2026-27-funding-guide.md).
 
 ---
 
-## 6. EWMBAA Internal Club Funding Rules
+## 6. EWMBAA MISC / Internal Club Funds (Program Office)
 
-For expenses funded through EWMBAA internal/club reserves:
+Expenses funded through EWMBAA's **MISC / internal club reserves** (allocated by the Haas Program Office) are **not** subject to Graduate Assembly (GA) restrictions:
 
 * **Pre-Approval:** All purchases must be pre-approved by the EWMBAA Executive Board / VP of Finance before purchase.
-* **GA-Ineligible Expenses:** Items that cannot be paid via GA funding (e.g., alcohol, alumni/selective mixers, thank-you gifts) may be budgeted under EWMBAA internal reserves, subject to board approval.
-* **Payment Routing:** Internal club expenditures are still routed through CalLink Finance using the organization's Miscellaneous/Club reserve account.
+* **GA-Ineligible Items Are Allowed Here:** Alcohol, bar tabs, branded merch/apparel, thank-you gifts, and alumni or selective mixers **are eligible** under MISC funds, subject to board/VP Finance approval.
+* **Always Separate Funding Sources:** Never put alcohol or other GA-banned items on a GA-funded Purchase Request. Split the expense across two PRs (or add explicit split instructions in Special Instructions) so GA and MISC lines stay clean.
+* **Payment Routing:** Internal club expenditures are still routed through CalLink Finance using the organization's MISC / Club reserve account.

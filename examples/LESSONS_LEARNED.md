@@ -1,6 +1,6 @@
 # GA Funding Lessons Learned (Summer 2026 Round)
 
-Based on an analysis of the Summer 2026 Graduate Assembly (GA) funding recommendations and decisions in [GRSO and Independent Organizer Funding.xlsx](file:///Users/allanyeung/Documents/ewmba-fund/GRSO%20and%20Independent%20Organizer%20Funding.xlsx), here are the key lessons learned for drafting and submitting successful funding proposals.
+Based on an analysis of the Summer 2026 Graduate Assembly (GA) funding recommendations and decisions (`GRSO and Independent Organizer Funding.xlsx`, kept offline), here are the key lessons learned for drafting and submitting successful funding proposals.
 
 ---
 

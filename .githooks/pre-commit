@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+python3 scripts/check_privacy.py --staged
+
+if [ -f "scripts/validate_manifests.py" ] && [ -f "plugin.json" ]; then
+  python3 scripts/validate_manifests.py
+fi
