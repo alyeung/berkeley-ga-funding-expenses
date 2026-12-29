@@ -1,11 +1,11 @@
 ---
-name: ewmba-reimbursement-prep
+name: club-reimbursement-prep
 description: Prepare and validate UC Berkeley student organization out-of-pocket reimbursement packets (GA and internal club/MISC funds). Covers the 3-step student checklist (ASUC DocuSign direct deposit, consolidated receipt + payment proof PDF, email template to club finance approvers), officer Stage 1→2 review in CalLink, and separating GA-funded rules from internal/MISC-funded expenses (where alcohol, merch, and gifts are allowed).
 ---
 
-# EWMBAA Reimbursement Prep
+# Club Reimbursement Prep
 
-Help EWMBAA students submit complete reimbursement packets and help officers review them against GA vs. EWMBAA MISC rules before filing or approving in CalLink.
+Help UC Berkeley student organization members submit complete reimbursement packets and help officers review them against GA vs. internal club/MISC rules before filing or approving in CalLink.
 
 ## Reference Files
 * `references/reimbursement-guidelines.md` — 3-step student checklist, ASUC DocuSign link, and email template to your club's finance approvers.
@@ -27,7 +27,7 @@ Help EWMBAA students submit complete reimbursement packets and help officers rev
 ### For Officers / Board Members (Reviewing a Packet)
 1. **Confirm the funding source first:**
    * **GA Funds:** Enforce all GA restrictions — no alcohol, branded merch, gifts, bottled water, or non-compostable cutlery; food cap **$20/grad student + $1/other**; **20% tip cap** (written justification required above 20%); **30-day** submission deadline; **Dec 31 / Jun 30** cutoffs.
-   * **EWMBAA MISC Funds (Program Office):** Alcohol, branded merch, thank-you gifts, and alumni/selective mixers **are allowed** with board/VP Finance pre-approval. Still verify itemized receipt, payment proof, and no cash/Venmo/Zelle/PayPal.
+   * **Internal Club / MISC Funds (e.g., Program Office / EWMBAA MISC):** Alcohol, branded merch, thank-you gifts, and alumni/selective mixers **are allowed** with board/VP Finance pre-approval. Still verify itemized receipt, payment proof, and no cash/Venmo/Zelle/PayPal.
    * **Split expenses:** If a single receipt contains both GA-eligible items and MISC-only items (e.g., food + alcohol), recommend **two separate PRs** (preferred for separate POs) or explicit split instructions in Question 5 (Special Instructions).
 2. **Check payee & self-approval rules:**
    * All payee fields (name, address, phone, email, UID) must match the **student**, not the submitting officer.
