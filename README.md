@@ -29,8 +29,6 @@ npx skills add alyeung/berkeley-ga-funding-expenses
 * **Antigravity:** `agy plugin install https://github.com/alyeung/berkeley-ga-funding-expenses`
 * **Gemini CLI:** `gemini extensions install https://github.com/alyeung/berkeley-ga-funding-expenses`
 
-> **Already installed as `berkeley-ga-funding-expenses`?** Remove the old plugin and reinstall so it picks up the new `berkeley-ga` name.
-
 ---
 
 ## What It Does
