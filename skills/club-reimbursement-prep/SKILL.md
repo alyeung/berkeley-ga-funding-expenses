@@ -1,5 +1,5 @@
 ---
-name: ewmba-reimbursement-prep
+name: club-reimbursement-prep
 description: Prepare and validate UC Berkeley student organization out-of-pocket reimbursement packets (GA and internal club/MISC funds). Covers the 3-step student checklist (ASUC DocuSign direct deposit, consolidated receipt + payment proof PDF, email template to club finance approvers), officer Stage 1→2 review in CalLink, and separating GA-funded rules from internal/MISC-funded expenses (where alcohol, merch, and gifts are allowed).
 ---
 

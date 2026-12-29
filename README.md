@@ -30,7 +30,7 @@ npx skills add alyeung/berkeley-ga-funding-expenses
 | Part | What it does |
 | :--- | :--- |
 | [`skills/ga-funding-proposal`](./skills/ga-funding-proposal/SKILL.md) | Drafts GA grant requests. Checks deadlines, food caps, and plant-based bonus rules. |
-| [`skills/ewmba-reimbursement-prep`](./skills/ewmba-reimbursement-prep/SKILL.md) | Checks receipts, PDFs, and email drafts. Reviews packets before CalLink approval. |
+| [`skills/club-reimbursement-prep`](./skills/club-reimbursement-prep/SKILL.md) | Checks receipts, PDFs, and email drafts. Reviews packets before CalLink approval. |
 | [`rules/AGENTS.md`](./rules/AGENTS.md) | Keeps rules active: check who pays first, verify limits, protect private data. |
 | [`REIMBURSEMENT_GUIDELINES.md`](./REIMBURSEMENT_GUIDELINES.md) | 3-step student checklist and email template for club finance officers. |
 | [`OFFICER_FINANCE_GUIDE.md`](./OFFICER_FINANCE_GUIDE.md) | Officer guide for CalLink roles, Stage 1 → Stage 2 approval, and split bills. |
